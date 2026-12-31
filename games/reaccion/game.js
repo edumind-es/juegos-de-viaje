@@ -30,14 +30,16 @@ export function iniciar(ctx) {
   let ronda = 0;
   let puntos = 0;
   let enPausa = false;
-  let pendiente = null; // temporizador de la ronda en curso
+  // temporizadores que vencieron durante la pausa, en orden. Tienen que caber varios:
+  // tras acertar quedan dos en marcha (el paso de ronda y el fin del tiempo visible)
+  let pendientes = [];
 
   const timers = new Set();
   const luego = (fn, ms) => {
     const t = setTimeout(() => {
       timers.delete(t);
       if (!enPausa) fn();
-      else pendiente = () => fn();
+      else pendientes.push(fn);
     }, ms);
     timers.add(t);
     return t;
@@ -159,14 +161,15 @@ export function iniciar(ctx) {
     destruir() {
       timers.forEach(clearTimeout);
       timers.clear();
+      pendientes = [];
     },
     pausa(activa) {
       enPausa = activa;
-      if (!activa && pendiente) {
-        const fn = pendiente;
-        pendiente = null;
-        fn();
-      }
+      if (activa) return;
+      // al reanudar se ejecuta todo lo que venció en pausa, en el orden en que venció
+      const cola = pendientes;
+      pendientes = [];
+      cola.forEach((fn) => fn());
     },
   };
 }

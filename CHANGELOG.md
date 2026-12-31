@@ -3,6 +3,13 @@
 Formato libre, una entrada por versión publicada. La versión es la de `VERSION` en
 `service-worker.js`, que es lo que hace que las tablets recojan la actualización.
 
+## v1.6.1 — 2026-12-30
+
+### Corrección
+- Reacción: el juego se quedaba sin figuras si se pulsaba Pausa justo después de acertar
+  y la pausa duraba más que el tiempo de la ronda. Ahora al seguir jugando pasa a la
+  ronda siguiente, se pause cuando se pause.
+
 ## v1.6.0 — 2026-10-30
 
 ### Juego nuevo: Ahorcado

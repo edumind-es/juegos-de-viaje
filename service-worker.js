@@ -7,7 +7,7 @@
  * caché nueva, borrará las antiguas y el modo sin conexión seguirá intacto.
  */
 
-const VERSION = 'v1.6.0';
+const VERSION = 'v1.6.1';
 const CACHE = `etg-${VERSION}`;
 
 const ARCHIVOS = [
