@@ -74,11 +74,9 @@ Juegos de viaje es un proyecto personal, no un producto oficial de ninguna admin
 <details>
 <summary><b>Para quien programa</b></summary>
 
-Versión del código: 1.6.0 · [Cambios](CHANGELOG.md) · [Decisiones](DECISIONES.md) · [Seguridad](SECURITY.md) · [Colaborar](CONTRIBUTING.md)
+Versión: 1.6.1 · [Cambios](CHANGELOG.md) · [Decisiones](DECISIONES.md) · [Seguridad](SECURITY.md) · [Colaborar](CONTRIBUTING.md)
 
 HTML, CSS y JavaScript con módulos ES. Sin compilación, sin npm y sin servidor: son archivos estáticos. No hay analítica ni recursos externos. Las fuentes van incluidas y los sonidos se generan con Web Audio. Los datos se guardan en `localStorage`.
-
-La web lleva la 1.6.1, que corrige un fallo de Reacción: el juego se quedaba sin figuras si se pausaba justo después de acertar.
 
 ### Desplegar
 
