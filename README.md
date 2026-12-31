@@ -1,18 +1,82 @@
-# Juegos de viaje · EDUmind
+# Juegos de viaje
 
-PWA educativa para dos jugadoras (5 y 8 años), pensada para usarse **sin conexión**
-durante un viaje, instalada en una tablet Android o iPad.
+[![Juegos de viaje. Viaje largo. Diez juegos.](docs/capturas/portada.jpg)](https://games.edumind.es)
 
-- HTML + CSS + JavaScript vanilla (módulos ES). **Sin build, sin npm, sin frameworks.**
-- Funciona al 100 % offline tras la primera carga, incluida la recarga de página.
-- Sin backend, sin analítica, sin CDNs. Las fuentes están autoalojadas y los
-  sonidos se sintetizan con la Web Audio API (no hay ni un fichero de audio).
-- Todos los datos (perfiles, estrellas, medallas, panel de check-in) se guardan
-  **solo en el dispositivo**, con `localStorage`. Nunca sale nada del aparato.
+Diez juegos cortos para niñas y niños de 5 a 8 años, pensados para el coche, el tren o el avión.
+Son gratis, funcionan sin internet y no tienen anuncios ni compras.
 
----
+**[Abrir Juegos de viaje](https://games.edumind.es)** · [Tus datos](#dónde-están-los-datos) · [Escribir a Luis](mailto:contacto@edumind.es)
 
-## Desplegar
+## Elige un color y toca
+
+![Un mandala en blanco se va llenando de color hasta que aparece la medalla de artista](docs/capturas/colorear.gif)
+
+Se elige un color, se toca una zona y se pinta sola. También hay pincel y goma.
+En la imagen va acelerado.
+
+## Así es por dentro
+
+| | |
+|---|---|
+| [![Menú de Luna con los diez juegos y sus estrellas](docs/capturas/menu.png)](docs/capturas/menu.png)<br>**Diez juegos**<br>Cada uno guarda sus estrellas. | [![Tablero de dibujos con catorce casillas ya marcadas](docs/capturas/checkin.png)](docs/capturas/checkin.png)<br>**Lo que se ve por la ventanilla**<br>El tablero dura todo el viaje. |
+| [![Mapa de España por provincias con la pregunta «Toca la provincia de Málaga»](docs/capturas/geografia.png)](docs/capturas/geografia.png)<br>**Geografía**<br>Provincias, países, banderas, ríos y mares. | [![Un globo con cara, una palabra a medias y el teclado de letras](docs/capturas/ahorcado.png)](docs/capturas/ahorcado.png)<br>**El ahorcado, con un globo**<br>Se juega en solitario o uno contra uno. |
+| [![Una resta con nubes para contar y el texto en mayúsculas](docs/capturas/sumas.png)](docs/capturas/sumas.png)<br>**Con 5 años, en mayúsculas**<br>Y con objetos para contar. | [![Dieciséis cartas con una maleta y un coche levantados](docs/capturas/memoria.png)](docs/capturas/memoria.png)<br>**Memoria**<br>Ocho cartas a los 5 años y dieciséis a los 8. |
+
+Los nombres y los datos de las capturas son inventados.
+
+## Qué más hace
+
+- **Ajusta la dificultad sola,** según la edad que pongas en cada perfil: hasta 6 años o desde 7.
+- **Lee las instrucciones en voz alta,** si tu aparato tiene voz en español.
+- **Celebra lo propio:** hay medallas, pero no compara a una persona con otra.
+- **No castiga el fallo.** Al terminar siempre se puede repetir.
+- **Se silencia con un botón,** que en un tren se agradece.
+
+## Antes de salir de viaje
+
+**Prepárala en casa, con wifi.** Instálala en la tableta, ábrela una vez desde su icono y espera a leer «Lista para el modo avión». Si solo la abres en el navegador, puede que luego no funcione sin conexión.
+
+En un iPad o un iPhone, instálala desde Safari: *Compartir* → *Añadir a pantalla de inicio*.
+
+Cambia los nombres y las edades en «Editar perfiles». Hay dos perfiles, ni más ni menos: en clase, úsala en pareja o por turnos.
+
+## Dónde están los datos
+
+Los perfiles, las estrellas, las medallas y el tablero del viaje se guardan solo en tu aparato. La app no envía nada.
+
+El riesgo es perderlos: si borras los datos del navegador o desinstalas la app, se empieza de cero. No hay copia de seguridad.
+
+Si la tableta es compartida, usa un apodo en lugar del nombre.
+
+## ¿Qué necesitas?
+
+| Tu caso | Ve aquí |
+|---|---|
+| Quiero verla ahora | [Abre Juegos de viaje](https://games.edumind.es) y toca «Luna» |
+| Salgo mañana | Sigue los pasos de [Antes de salir de viaje](#antes-de-salir-de-viaje) |
+| Quiero ayudar sin programar | [Cómo colaborar](CONTRIBUTING.md) |
+| Algo falla o no se entiende | [Cuéntalo aquí](https://github.com/edumind-es/juegos-de-viaje/issues), sin datos personales |
+
+## ¿Puedo usarlo y cambiarlo?
+
+Sí. Puedes usarlo, copiarlo, cambiarlo y compartirlo. Si publicas una versión tuya, comparte también su código con la misma libertad. La licencia es doble, AGPL-3.0 o posterior o EUPL-1.2, [a tu elección](LICENSE).
+
+EDUmind® es marca registrada. Puedes usar la app y compartirla gratis con su nombre y su logo, sin pedir permiso. Si publicas una versión modificada, ponle otro nombre y otro logo. Para usar la marca con fines comerciales, [pide permiso](TRADEMARKS.md).
+
+Juegos de viaje es un proyecto personal, no un producto oficial de ninguna administración.
+
+**EDUmind® · Luis Vilela Acuña**
+
+<details>
+<summary><b>Para quien programa</b></summary>
+
+Versión del código: 1.6.0 · [Cambios](CHANGELOG.md) · [Decisiones](DECISIONES.md) · [Seguridad](SECURITY.md) · [Colaborar](CONTRIBUTING.md)
+
+HTML, CSS y JavaScript con módulos ES. Sin compilación, sin npm y sin servidor: son archivos estáticos. No hay analítica ni recursos externos. Las fuentes van incluidas y los sonidos se generan con Web Audio. Los datos se guardan en `localStorage`.
+
+La web lleva la 1.6.1, que corrige un fallo de Reacción: el juego se quedaba sin figuras si se pausaba justo después de acertar.
+
+### Desplegar
 
 Basta con servir la carpeta como sitio estático. No hay nada que compilar.
 
@@ -26,7 +90,7 @@ cachear con holgura `assets/`, y servir `manifest.json` como `application/manife
 
 La configuración concreta de producción no se publica; ver [OPEN_SOURCE_RELEASE.md](OPEN_SOURCE_RELEASE.md).
 
-### Probar en local sin servidor web
+#### Probar en local sin servidor web
 
 ```bash
 cd juegos-de-viaje
@@ -37,9 +101,7 @@ python3 -m http.server 8080
 Abrir `index.html` con doble clic **no** funciona: los módulos ES y el service
 worker necesitan un origen `http(s)://`.
 
----
-
-## Instalar en la tablet
+### Instalar en la tablet
 
 **Android (Chrome):** abrir `https://games.edumind.es` → aparece el botón
 "Instalar en la tablet" en la pantalla de perfiles, o menú ⋮ → *Instalar aplicación*.
@@ -49,7 +111,7 @@ botón *Compartir* → *Añadir a pantalla de inicio*. En iOS todos los navegado
 WebKit, pero el soporte de service workers en apps instaladas está garantizado por la
 vía de Safari; con otros navegadores puede quedarse en un simple acceso directo.
 
-### El paso que no se puede saltar
+#### El paso que no se puede saltar
 
 En iOS, **la app instalada tiene su propio almacenamiento, separado del navegador**.
 Todo lo que se descargó navegando por la web *no* está dentro de la app del icono.
@@ -65,9 +127,7 @@ Ese mismo recuadro está siempre disponible dentro de la app en el botón de la 
 (barra superior del hub). Es la forma de comprobar en la propia tablet, sin cables ni
 consola, si el modo sin conexión está realmente listo.
 
----
-
-## Actualizar la app
+### Actualizar la app
 
 1. Editar los ficheros que haga falta.
 2. Subir la versión en `service-worker.js`:
@@ -84,9 +144,7 @@ app queda lista al siguiente arranque.
    también a la lista `ARCHIVOS`** del service worker, o no estará disponible sin red.
 4. Anotar el cambio en [CHANGELOG.md](CHANGELOG.md).
 
----
-
-## Estructura
+### Estructura
 
 ```
 edumind_travel_games/
@@ -114,9 +172,7 @@ edumind_travel_games/
 └── deploy/generar_mapas.py  genera los mapas SVG desde Natural Earth
 ```
 
----
-
-## Los juegos y su dificultad
+### Los juegos y su dificultad
 
 El nivel **no se elige a mano**: lo determina la edad del perfil activo
 (hasta 6 años → nivel 1; 7 en adelante → nivel 2).
@@ -137,9 +193,7 @@ El nivel **no se elige a mano**: lo determina la edad del perfil activo
 El panel de check-in **se guarda entre sesiones**: dura todo el viaje hasta que
 se pulse "Empezar de nuevo".
 
----
-
-## Decisiones de diseño para peques
+### Decisiones de diseño para peques
 
 - **Lectura en mayúsculas para el perfil de 5 años.** A esa edad aún no se leen bien
   las minúsculas, así que con el perfil de nivel 1 todo el texto que hay que *leer*
@@ -160,17 +214,13 @@ se pulse "Empezar de nuevo".
 - Objetivo táctil mínimo de 56 px y nada que dependa de `hover`.
 - Sin modo oscuro: la paleta clara es parte de la identidad.
 
----
-
-## Editar los perfiles
+### Editar los perfiles
 
 En la pantalla inicial, botón **Editar perfiles**: nombre, edad (que decide la
 dificultad), cara y color. Vienen configurados como *Sol* (5 años) y *Luna*
 (8 años); cámbialos por los nombres de quienes vayan a jugar.
 
----
-
-## Los mapas de Geografía
+### Los mapas de Geografía
 
 Los mapas **no se descargan en ejecución**: son paths SVG ya proyectados y
 simplificados, guardados como módulos JS en `games/geografia/datos/`.
@@ -190,7 +240,7 @@ Las banderas (99) están **dibujadas por código** en `games/geografia/banderas.
 con primitivas geométricas (franjas, cruces nórdicas, estrellas): ni imágenes ni
 emoji. Añadir una es escribir una línea en ese diccionario.
 
-## Cómo modificarlo
+### Cómo modificarlo
 
 No hay build: se edita el fichero, se sube `VERSION` en `service-worker.js` y se sirve la carpeta.
 
@@ -215,7 +265,7 @@ No hay build: se edita el fichero, se sube `VERSION` en `service-worker.js` y se
   vacías las funciones exportadas. No hay ningún otro servicio que desactivar: no hay
   analítica, ni backend, ni cargas externas.
 
-## Hecho con IA
+### Hecho con IA
 
 Este recurso se ha desarrollado con *vibe coding* con asistencia de IA (Claude Code y
 ChatGPT), siguiendo la [política de IA de EDUmind](https://edumind.es/es/legal/ia).
@@ -234,9 +284,8 @@ Lo que ha comprobado el autor:
 No hay pruebas automáticas ni integración continua: el proyecto no tiene build ni
 dependencias, y las comprobaciones se hacen a mano en dispositivo.
 
-## Créditos
+### Créditos
 
-EDUmind — Luis Vilela Acuña.
 Tipografías: [Fraunces](https://fonts.google.com/specimen/Fraunces) y
 [Outfit](https://fonts.google.com/specimen/Outfit), ambas bajo SIL Open Font License 1.1
 ([assets/fonts/OFL.txt](assets/fonts/OFL.txt)).
@@ -244,9 +293,7 @@ Datos geográficos: [Natural Earth](https://www.naturalearthdata.com/), dominio 
 Inventario completo del material ajeno en [CREDITS.md](CREDITS.md); el porqué de las
 decisiones de diseño y privacidad, en [DECISIONES.md](DECISIONES.md).
 
----
-
-## Colaborar
+### Colaborar
 
 Se puede colaborar **sin programar**: contar cómo ha ido con tus peques o en tu aula, reportar un fallo, revisar los textos o traducir. Todo el proyecto está en español. Empieza por [CONTRIBUTING.md](CONTRIBUTING.md) y el [código de conducta](CODE_OF_CONDUCT.md).
 
@@ -254,12 +301,4 @@ Se puede colaborar **sin programar**: contar cómo ha ido con tus peques o en tu
 
 Este repositorio es una *release saneada*: no incluye la configuración de despliegue de producción. Ver [OPEN_SOURCE_RELEASE.md](OPEN_SOURCE_RELEASE.md).
 
-## Licencia
-
-Licencia doble **AGPL-3.0-or-later** *o* **EUPL-1.2**, a elección de quien la reutilice. Ver [LICENSE](LICENSE) y [NOTICE](NOTICE). Dentro de la app, el botón **Acerca de** de la pantalla de perfiles muestra la autoría, la licencia y el enlace a este repositorio.
-
-Las tipografías Fraunces y Outfit se distribuyen bajo SIL Open Font License 1.1. Los mapas derivan de [Natural Earth](https://www.naturalearthdata.com) (dominio público).
-
-EDUmind® es marca registrada en España (OEPM). Puedes usar la app y compartirla gratis con su nombre y su logo, sin pedir permiso. Si publicas una versión modificada, ponle otro nombre y otro logo. Para usar la marca con fines comerciales, pide permiso: ver [TRADEMARKS.md](TRADEMARKS.md).
-
-Por **Luis Vilela Acuña** — maestro de Educación Física.
+</details>
