@@ -38,5 +38,5 @@ en [assets/fonts/OFL.txt](assets/fonts/OFL.txt).
 
 ## Marca
 
-EDUmind® es marca registrada en España (OEPM). La marca y los logotipos no se ceden con
-la licencia del código; ver [TRADEMARKS.md](TRADEMARKS.md).
+EDUmind® es marca registrada en España (OEPM). La marca y los logotipos se pueden compartir gratis con
+la app sin modificar; ver [TRADEMARKS.md](TRADEMARKS.md).
